@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PaintVerse AI Admin Dashboard</title>
+
+  <link rel="stylesheet" href="dashboard.css">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Google Icons -->
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+  <div class="container">
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h2 class="logo">PaintVerse AI</h2>
+
+      <ul>
+        <li onclick="window.location.href='dashboard.html'">
+          <span class="material-icons">dashboard</span>
+          <span>Dashboard</span>
+        </li>
+
+        <li onclick="window.location.href='products.html'">
+          <span class="material-icons">inventory</span>
+          <span>Products</span>
+        </li>
+
+        <li onclick="window.location.href='orders.html'">
+          <span class="material-icons">shopping_cart</span>
+          <span>Orders</span>
+        </li>
+
+        <li onclick="window.location.href='users.html'">
+          <span class="material-icons">people</span>
+          <span>Users</span>
+        </li>
+
+        <li onclick="logout()">
+          <span class="material-icons">logout</span>
+          <span>Logout</span>
+        </li>
+      </ul>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+
+      <!-- Topbar -->
+      <div class="topbar">
+        <h1>Admin Dashboard</h1>
+
+        <div class="admin-info">
+          <span class="material-icons">account_circle</span>
+          <span id="adminName">Admin</span>
+        </div>
+      </div>
+
+      <!-- Stats Cards -->
+      <div class="stats-container">
+        <div class="stat-card users">
+          <div class="card-content">
+            <h3>Total Users</h3>
+            <p id="totalUsers">0</p>
+          </div>
+          <span class="material-icons icon">people</span>
+        </div>
+
+        <div class="stat-card products">
+          <div class="card-content">
+            <h3>Total Products</h3>
+            <p id="totalProducts">3</p>
+          </div>
+          <span class="material-icons icon">inventory_2</span>
+        </div>
+
+        <div class="stat-card orders">
+          <div class="card-content">
+            <h3>Total Orders</h3>
+            <p id="totalOrders">2</p>
+          </div>
+          <span class="material-icons icon">shopping_cart</span>
+        </div>
+
+        <div class="stat-card revenue">
+          <div class="card-content">
+            <h3>Total Revenue</h3>
+            <p id="totalRevenue">₹5000</p>
+          </div>
+          <span class="material-icons icon">payments</span>
+        </div>
+      </div>
+
+      <!-- Charts -->
+      <div class="charts-container">
+        <div class="chart-card">
+          <h3>Monthly Orders</h3>
+          <canvas id="ordersChart"></canvas>
+        </div>
+
+        <div class="chart-card">
+          <h3>Product Categories</h3>
+          <canvas id="categoryChart"></canvas>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="dashboard.js"></script>
+</body>
+</html>

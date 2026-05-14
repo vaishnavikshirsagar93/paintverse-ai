@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>PaintVerse AI Admin Login</title>
+<link rel="stylesheet" href="admin-login.css">
+</head>
+<body>
+
+<div class="overlay">
+
+    <!-- LEFT SIDE TEXT -->
+    <div class="left-content">
+        <h1>PaintVerse AI</h1>
+        <div class="line"></div>
+        <p>Secure access to your Admin Dashboard</p>
+    </div>
+
+    <!-- RIGHT SIDE LOGIN BOX -->
+    <div class="login-box">
+
+        <div class="profile-icon">
+            <img src="icons/admin-login.png" alt="Admin">
+        </div>
+
+        <!-- UPDATED FORM -->
+        <form id="loginForm">
+
+            <div class="input-box">
+                <span class="icon">✉</span>
+                <input type="email" id="email" placeholder="Email ID" required>
+            </div>
+
+            <div class="input-box">
+                <span class="icon">🔒</span>
+                <input type="password" id="password" placeholder="Password" required>
+            </div>
+
+            <div class="options">
+                <label>
+                    <input type="checkbox"> Remember me
+                </label><a href="forgot-password.html" class="forgot-link">Forgot Password?</a>
+                
+            </div>
+
+            <button type="submit" class="login-btn">LOGIN</button>
+
+        </form>
+
+    </div>
+
+</div>
+<script src="admin-login.js"></script>
+</body>
+</html>

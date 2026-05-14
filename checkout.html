@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Checkout - PaintVerse AI</title>
+  <link rel="stylesheet" href="checkout.css">
+</head>
+<body>
+
+  <header class="checkout-header">
+    <h2>Checkout</h2>
+  </header>
+
+  <main class="checkout-page">
+
+    <!-- Address Form -->
+    <div class="checkout-left">
+      <h3>Delivery Address</h3>
+
+      <form id="checkoutForm">
+        <input type="text" id="name" placeholder="Full Name" required>
+        <input type="text" id="phone" placeholder="Mobile Number" required>
+        <input type="text" id="address" placeholder="Address" required>
+        <input type="text" id="city" placeholder="City" required>
+        <input type="text" id="pincode" placeholder="Pincode" required>
+
+        <h3>Payment Method</h3>
+
+        <label><input type="radio" name="payment" value="COD" checked> Cash on Delivery</label><br>
+        <label><input type="radio" name="payment" value="UPI"> UPI</label><br>
+        <label><input type="radio" name="payment" value="Card"> Card</label>
+
+        <button type="submit" id="payBtn">Proceed to Payment</button>
+      </form>
+    </div>
+
+    <!-- Order Summary -->
+    <div class="checkout-right">
+      <h3>Order Summary</h3>
+      <div id="checkoutItems"></div>
+      <h3>Total: ₹<span id="checkoutTotal">0</span></h3>
+    </div>
+
+  </main>
+
+  <script src="checkout.js"></script>
+ <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+</body>
+</html>

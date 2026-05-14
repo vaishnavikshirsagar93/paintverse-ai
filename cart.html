@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PaintVerse AI Cart</title>
+  <link rel="stylesheet" href="cart.css" />
+  <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="cart-header">
+    <div class="cart-header-left">
+      <h2><span class="material-icons">shopping_cart</span> My Cart</h2>
+      <p>Your selected paints, shades and décor items</p>
+    </div>
+    <a href="products.html" class="continue-shopping">
+      <span class="material-icons">arrow_back</span>
+      Continue Shopping
+    </a>
+  </header>
+
+  <!-- ================= CART PAGE ================= -->
+  <main class="cart-page">
+
+    <!-- LEFT SIDE -->
+    <section class="cart-left">
+      <div class="cart-section-title">
+        <h3>Shopping Cart</h3>
+        <p>Review your selected items before checkout</p>
+      </div>
+
+      <div id="cartItems" class="cart-items"></div>
+    </section>
+
+    <!-- RIGHT SIDE -->
+    <aside class="cart-right">
+
+      <!-- PRICE DETAILS -->
+      <div class="price-box">
+        <h3>PRICE DETAILS</h3>
+
+        <div class="price-row">
+          <span>Subtotal</span>
+          <span id="summarySubtotal">₹0</span>
+        </div>
+
+        <div class="price-row">
+          <span>Delivery</span>
+          <span id="summaryDelivery">₹0</span>
+        </div>
+
+        <div class="price-row">
+          <span>Platform Fee</span>
+          <span>₹0</span>
+        </div>
+
+        <div class="price-row total-row">
+          <span>Total Amount</span>
+          <span id="cartTotal">₹0</span>
+        </div>
+
+        <button id="checkoutBtn" class="checkout-btn">
+          <span class="material-icons">payments</span>
+          Proceed to Checkout
+        </button>
+      </div>
+
+      <!-- TRUST / BENEFITS BOX -->
+      <div class="cart-benefits">
+        <h3>Why shop with PaintVerse AI?</h3>
+
+        <div class="benefit-item">
+          <span class="material-icons">verified</span>
+          <p>Premium quality paint collections</p>
+        </div>
+
+        <div class="benefit-item">
+          <span class="material-icons">local_shipping</span>
+          <p>Fast and secure delivery</p>
+        </div>
+
+        <div class="benefit-item">
+          <span class="material-icons">palette</span>
+          <p>Wide range of shades and finishes</p>
+        </div>
+
+        <div class="benefit-item">
+          <span class="material-icons">support_agent</span>
+          <p>Expert support for paint selection</p>
+        </div>
+      </div>
+
+    </aside>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer-container">
+
+      <!-- Follow Us -->
+      <div class="footer-column brand-column">
+        <h3>PaintVerse AI</h3>
+        <p>
+          Premium paints and textures that bring life,
+          warmth, and beauty to every home.
+        </p>
+
+        <div class="follow-us">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#"><img src="icons/Insta.png" alt="Instagram" width="30"></a>
+            <a href="#"><img src="icons/Facebook.png" alt="Facebook" width="30"></a>
+            <a href="#"><img src="icons/YouTube.png" alt="YouTube" width="30"></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="colors.html">Colors</a>
+        <a href="visualizer.html">Visualizer</a>
+      </div>
+
+      <!-- Contact -->
+      <div class="footer-column">
+        <h3>Contact</h3>
+        <p><img src="icons/email.png" alt="Email" width="20"> support@PaintVerse AI.com</p>
+        <p><img src="icons/phone.png" alt="Phone" width="20"> +91 9999999999</p>
+        <p><img src="icons/location.png" alt="Location" width="20"> Pune, India</p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 PaintVerse AI. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+</html>

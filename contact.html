@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | PaintVerse AI</title>
+  <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<header>
+  <div class="logo-container">
+    <img src="images/logo.png" alt="PaintVerse AI" class="logo-img">
+    <h2 class="logo-text">Paint<span>Verse AI</span></h2>
+  </div>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="products.html">Products</a>
+    <a href="colors.html">Colors</a>
+    <a href="visualizer.html">Visualizer</a>
+    <a href="contact.html" class="active">Contact</a>
+    <a href="liked-colors.html">❤️</a>
+    <a href="cart.html">🛒</a>
+  </nav>
+</header>
+
+<section class="contact-hero">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <span>We’re Here to Help</span>
+    <h1>Contact PaintVerse AI</h1>
+    <p>Get expert help for paint selection, shades, and visualizer support.</p>
+  </div>
+</section>
+
+<section class="contact-cards">
+  <div class="card">
+    <h3>📧 Email</h3>
+    <p>support@PaintVerse AI.com</p>
+  </div>
+
+  <div class="card">
+    <h3>📞 Phone</h3>
+    <p>+91 99999 99999</p>
+  </div>
+
+  <div class="card">
+    <h3>📍 Location</h3>
+    <p>Pune, Maharashtra, India</p>
+  </div>
+</section>
+
+<section class="contact-section">
+
+  <div class="contact-form-box">
+    <h2>Let’s Talk About Your Perfect Paint Choice</h2>
+    <p>Share your query with us — from paint selection to visualization support, we’re here to help you create your dream space.</p>
+
+    <form id="contactForm">
+      <div class="input-group">
+        <label>Full Name</label>
+        <input type="text" id="name" placeholder="Enter your name" required>
+      </div>
+
+      <div class="input-group">
+        <label>Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email" required>
+      </div>
+
+      <div class="input-group">
+        <label>Phone Number</label>
+        <input type="tel" id="phone" placeholder="Enter phone number" required>
+      </div>
+
+      <div class="input-group">
+        <label>Query Type</label>
+        <select id="queryType" required>
+          <option value="">Select query type</option>
+          <option value="Shade Selection">Shade Selection</option>
+          <option value="Interior Paint">Interior Paint</option>
+          <option value="Exterior Paint">Exterior Paint</option>
+          <option value="Texture Paint">Texture Paint</option>
+          <option value="Visualizer Help">Visualizer Help</option>
+        </select>
+      </div>
+
+      <div class="input-group">
+        <label>Message</label>
+        <textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+      </div>
+
+      <button type="submit">Submit Query</button>
+      <p id="formMessage"></p>
+    </form>
+  </div>
+
+  <div class="map-box">
+    <h2>Find PaintVerse AI Near You</h2>
+    <p>Explore our location and connect with us for expert paint and color guidance.</p>
+
+    <div class="map-extra-info">
+  <div class="map-info-item">
+    <h4>📍 Visit Us</h4>
+    <p>Pune, Maharashtra, India</p>
+  </div>
+
+  <div class="map-info-item">
+    <h4>🕒 Working Hours</h4>
+    <p>Monday - Saturday | 9:00 AM - 7:00 PM</p>
+  </div>
+
+  <div class="map-info-item">
+    <h4>🚗 Easy to Reach</h4>
+    <p>Connect with our paint experts for color and product guidance.</p>
+  </div>
+</div>
+
+<a 
+  href="https://www.google.com/maps?q=Pune%20Maharashtra%20India" 
+  target="_blank" 
+  class="direction-btn">
+  Get Directions
+</a>
+
+    <iframe
+      src="https://www.google.com/maps?q=Pune%20Maharashtra%20India&output=embed"
+      loading="lazy"
+      referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </div>
+
+</section>
+
+<!-- ================= Footer ================= -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- Brand + Follow Us -->
+        <div class="footer-column brand-column">
+            <h3>PaintVerse AI</h3>
+            <p>
+                Premium paints and textures that bring life,
+                warmth, and beauty to every home.
+            </p>
+
+            <div class="follow-us">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#">
+                        <img src="icons/Insta.png" alt="Instagram" width="30">
+                        <img src="icons/Facebook.png" alt="Facebook" width="30">
+                        <img src="icons/YouTube.png" alt="YouTube" width="30">
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="colors.html">Colors</a>
+            <a href="visualizer.html">Visualizer</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column">
+            <h3>Contact</h3>
+            <p><img src="icons/email.png" alt="Email:" width="20"> support@PaintVerse AI.com</p>
+            <p><img src="icons/phone.png" alt="Phone:" width="20"> +91 9999999999</p>
+            <p><img src="icons/location.png" alt="Location:" width="20">Pune,India</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 PaintVerse AI. All rights reserved.
+    </div>
+</footer>
+
+<script src="contact.js"></script>
+</body>
+</html>

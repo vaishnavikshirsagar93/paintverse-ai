@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PaintVerse AI | Colors</title>
+  <link rel="stylesheet" href="colors.css">
+</head>
+<body>
+
+  <!--============ HEADER / NAVBAR ============-->
+<header>
+    <div class="logo-container">
+        <img src="images/logo.png" alt="PaintVerse AI" class="logo-img">
+        <h2 class="logo-text">Paint<span>Verse AI</span></h2>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="colors.html">Colors</a>
+        <a href="visualizer.html">Visualizer</a>
+         <a href="contact.html">Contact</a>
+        <a href="liked-colors.html">❤️</a>
+        <a href="cart.html">🛒</a>
+
+    </nav>
+</header>
+
+<hr>
+
+  <!-- Hero -->
+  <section class="color-hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">PREMIUM SHADE LIBRARY</span>
+      <h1>Discover Colours for Every Space</h1>
+      <p>
+        Explore warm, cool, neutral, and premium shades curated for modern homes,
+        elegant interiors, and stylish feature walls.
+      </p>
+    </div>
+  </section>
+
+  <!-- Quick Shade Explorer -->
+  <section class="quick-color-scroll section">
+    <div class="section-header">
+      <span class="mini-title">QUICK SHADE EXPLORER</span>
+      <h2>Slide Through Our Trending Colours</h2>
+      <p>
+        Browse a quick collection of popular shades and get inspired before exploring
+        the full colour library below.
+      </p>
+    </div>
+
+    <div class="slider-controls">
+      <button class="slider-arrow prev-btn" aria-label="Previous shades">&#10094;</button>
+
+      <div class="color-scroll" id="colorScroll">
+        <div class="scroll-color" data-name="Sunset Orange" data-code="CV-101" data-color="#f57c45" style="background:#f57c45;" title="Sunset Orange"></div>
+        <div class="scroll-color" data-name="Amber Glow" data-code="CV-102" data-color="#f5a623" style="background:#f5a623;" title="Amber Glow"></div>
+        <div class="scroll-color" data-name="Rose Blush" data-code="CV-103" data-color="#e97a8d" style="background:#e97a8d;" title="Rose Blush"></div>
+        <div class="scroll-color" data-name="Terracotta Charm" data-code="CV-104" data-color="#c96d4b" style="background:#c96d4b;" title="Terracotta Charm"></div>
+        <div class="scroll-color" data-name="Coral Bloom" data-code="CV-105" data-color="#f26b5b" style="background:#f26b5b;" title="Coral Bloom"></div>
+        <div class="scroll-color" data-name="Golden Ochre" data-code="CV-106" data-color="#d99b2b" style="background:#d99b2b;" title="Golden Ochre"></div>
+        <div class="scroll-color" data-name="Sky Blue" data-code="CV-201" data-color="#4fa3f7" style="background:#4fa3f7;" title="Sky Blue"></div>
+        <div class="scroll-color" data-name="Aqua Mist" data-code="CV-202" data-color="#42c7c7" style="background:#42c7c7;" title="Aqua Mist"></div>
+        <div class="scroll-color" data-name="Lavender Purple" data-code="CV-203" data-color="#8a6cd9" style="background:#8a6cd9;" title="Lavender Purple"></div>
+        <div class="scroll-color" data-name="Ocean Calm" data-code="CV-204" data-color="#4d7fa8" style="background:#4d7fa8;" title="Ocean Calm"></div>
+        <div class="scroll-color" data-name="Mint Breeze" data-code="CV-205" data-color="#8fd3c1" style="background:#8fd3c1;" title="Mint Breeze"></div>
+        <div class="scroll-color" data-name="Soft Teal" data-code="CV-206" data-color="#4c9e9e" style="background:#4c9e9e;" title="Soft Teal"></div>
+        <div class="scroll-color" data-name="Soft Beige" data-code="CV-301" data-color="#d8c6b3" style="background:#d8c6b3;" title="Soft Beige"></div>
+        <div class="scroll-color" data-name="Stone Grey" data-code="CV-302" data-color="#a8b1b9" style="background:#a8b1b9;" title="Stone Grey"></div>
+        <div class="scroll-color" data-name="Ivory Cream" data-code="CV-303" data-color="#efe3c8" style="background:#efe3c8;" title="Ivory Cream"></div>
+        <div class="scroll-color" data-name="Classic Taupe" data-code="CV-304" data-color="#b29a87" style="background:#b29a87;" title="Classic Taupe"></div>
+        <div class="scroll-color" data-name="Pearl White" data-code="CV-305" data-color="#f5f3ed" style="background:#f5f3ed;" title="Pearl White"></div>
+        <div class="scroll-color" data-name="Ash Sand" data-code="CV-306" data-color="#c8beb2" style="background:#c8beb2;" title="Ash Sand"></div>
+        <div class="scroll-color" data-name="Royal Plum" data-code="CV-401" data-color="#5e3a6d" style="background:#5e3a6d;" title="Royal Plum"></div>
+        <div class="scroll-color" data-name="Emerald Depth" data-code="CV-402" data-color="#2f6b5f" style="background:#2f6b5f;" title="Emerald Depth"></div>
+        <div class="scroll-color" data-name="Midnight Blue" data-code="CV-403" data-color="#283b63" style="background:#283b63;" title="Midnight Blue"></div>
+        <div class="scroll-color" data-name="Mocha Luxe" data-code="CV-404" data-color="#7a5b49" style="background:#7a5b49;" title="Mocha Luxe"></div>
+        <div class="scroll-color" data-name="Olive Stone" data-code="CV-405" data-color="#7b7d5d" style="background:#7b7d5d;" title="Olive Stone"></div>
+        <div class="scroll-color" data-name="Burgundy Silk" data-code="CV-406" data-color="#7c3048" style="background:#7c3048;" title="Burgundy Silk"></div>
+      </div>
+
+      <button class="slider-arrow next-btn" aria-label="Next shades">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- Intro -->
+  <section class="section color-intro">
+    <div class="section-header">
+      <span class="mini-title">COLOUR EXPERIENCE</span>
+      <h2>Find the Right Shade with Confidence</h2>
+      <p>
+        PaintVerse AI presents a curated colour library that helps users explore shades
+        by collection, mood, and style. Browse premium colour families and select
+        shades that match your interior vision.
+      </p>
+    </div>
+
+    <div class="intro-box">
+      <div class="intro-point">
+        <div class="icon">🎨</div>
+        <h3>Curated Collections</h3>
+        <p>
+          Shades are arranged in thoughtful groups so users can browse colours easily,
+          compare families quickly, and find the perfect tone with less confusion.
+        </p>
+      </div>
+
+      <div class="intro-point">
+        <div class="icon">📌</div>
+        <h3>Premium Shade Codes</h3>
+        <p>
+          Every colour includes a unique code for easy identification, better product
+          selection, and smooth communication between browsing, cart, and final choice.
+        </p>
+      </div>
+
+      <div class="intro-point">
+        <div class="icon">🏠</div>
+        <h3>Visualizer Ready</h3>
+        <p>
+          Select a shade here and connect it with the room visualizer to preview how
+          different colours can transform walls and interior spaces.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Search + Filter -->
+  <section class="section tools-section">
+    <div class="tools-wrapper">
+      <div class="search-box">
+        <input type="text" id="colorSearch" placeholder="Search colour name..." onkeyup="searchColors()">
+      </div>
+
+      <div class="filter-buttons">
+        <button class="filter-btn active" onclick="filterColors('all', this)">All</button>
+        <button class="filter-btn" onclick="filterColors('warm', this)">Warm</button>
+        <button class="filter-btn" onclick="filterColors('cool', this)">Cool</button>
+        <button class="filter-btn" onclick="filterColors('neutral', this)">Neutral</button>
+        <button class="filter-btn" onclick="filterColors('premium', this)">Premium</button>
+      </div>
+
+      <p class="shade-count" id="shadeCount">Showing 24 shades</p>
+    </div>
+  </section>
+
+  <!-- Warm Collection -->
+  <section class="shade-section" data-group="warm">
+    <div class="shade-header">
+      <span class="mini-title">Warm Collection</span>
+      <h2>Warm and Inviting Shades</h2>
+      <p>Perfect for lively, welcoming, and expressive interiors.</p>
+    </div>
+
+    <div class="collection-slider-wrapper">
+      <button class="collection-arrow prev-arrow" aria-label="Previous warm shades">&#10094;</button>
+
+      <div class="color-slider">
+        <div class="color-card warm" data-name="Sunset Orange" data-code="CV-101" data-color="#f57c45">
+          <div class="color-block" style="background:#f57c45;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-101</span>
+            <h3>Sunset Orange</h3>
+          </div>
+        </div>
+
+        <div class="color-card warm" data-name="Amber Glow" data-code="CV-102" data-color="#f5a623">
+          <div class="color-block" style="background:#f5a623;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-102</span>
+            <h3>Amber Glow</h3>
+          </div>
+        </div>
+
+        <div class="color-card warm" data-name="Rose Blush" data-code="CV-103" data-color="#e97a8d">
+          <div class="color-block" style="background:#e97a8d;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-103</span>
+            <h3>Rose Blush</h3>
+          </div>
+        </div>
+
+        <div class="color-card warm" data-name="Terracotta Charm" data-code="CV-104" data-color="#c96d4b">
+          <div class="color-block" style="background:#c96d4b;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-104</span>
+            <h3>Terracotta Charm</h3>
+          </div>
+        </div>
+
+        <div class="color-card warm" data-name="Coral Bloom" data-code="CV-105" data-color="#f26b5b">
+          <div class="color-block" style="background:#f26b5b;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-105</span>
+            <h3>Coral Bloom</h3>
+            <p class="shade-family">Family: Warm</p>
+            <p class="shade-detail">Temperature: Warm</p>
+            <p class="shade-detail">Tone: Mid Tone</p>
+            <p class="shade-detail">Finish: Matte / Sheen</p>
+          </div>
+        </div>
+
+        <div class="color-card warm" data-name="Golden Ochre" data-code="CV-106" data-color="#d99b2b">
+          <div class="color-block" style="background:#d99b2b;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-106</span>
+            <h3>Golden Ochre</h3>
+          </div>
+        </div>
+      </div>
+
+      <button class="collection-arrow next-arrow" aria-label="Next warm shades">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- Cool Collection -->
+  <section class="shade-section" data-group="cool">
+    <div class="shade-header">
+      <span class="mini-title">Cool Collection</span>
+      <h2>Fresh and Calm Shades</h2>
+      <p>Ideal for peaceful, refreshing, and balanced spaces.</p>
+    </div>
+
+    <div class="collection-slider-wrapper">
+      <button class="collection-arrow prev-arrow" aria-label="Previous cool shades">&#10094;</button>
+
+      <div class="color-slider">
+        <div class="color-card cool" data-name="Sky Blue" data-code="CV-201" data-color="#4fa3f7">
+          <div class="color-block" style="background:#4fa3f7;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-201</span>
+            <h3>Sky Blue</h3>
+          </div>
+        </div>
+
+        <div class="color-card cool" data-name="Aqua Mist" data-code="CV-202" data-color="#42c7c7">
+          <div class="color-block" style="background:#42c7c7;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-202</span>
+            <h3>Aqua Mist</h3>
+          </div>
+        </div>
+
+        <div class="color-card cool" data-name="Lavender Purple" data-code="CV-203" data-color="#8a6cd9">
+          <div class="color-block" style="background:#8a6cd9;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-203</span>
+            <h3>Lavender Purple</h3>
+          </div>
+        </div>
+
+        <div class="color-card cool" data-name="Ocean Calm" data-code="CV-204" data-color="#4d7fa8">
+          <div class="color-block" style="background:#4d7fa8;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-204</span>
+            <h3>Ocean Calm</h3>
+          </div>
+        </div>
+
+        <div class="color-card cool" data-name="Mint Breeze" data-code="CV-205" data-color="#8fd3c1">
+          <div class="color-block" style="background:#8fd3c1;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-205</span>
+            <h3>Mint Breeze</h3>
+          </div>
+        </div>
+
+        <div class="color-card cool" data-name="Soft Teal" data-code="CV-206" data-color="#4c9e9e">
+          <div class="color-block" style="background:#4c9e9e;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-206</span>
+            <h3>Soft Teal</h3>
+          </div>
+        </div>
+      </div>
+
+      <button class="collection-arrow next-arrow" aria-label="Next cool shades">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- Neutral Collection -->
+  <section class="shade-section" data-group="neutral">
+    <div class="shade-header">
+      <span class="mini-title">Neutral Collection</span>
+      <h2>Elegant Everyday Shades</h2>
+      <p>Balanced tones for timeless, premium, and versatile interiors.</p>
+    </div>
+
+    <div class="collection-slider-wrapper">
+      <button class="collection-arrow prev-arrow" aria-label="Previous neutral shades">&#10094;</button>
+
+      <div class="color-slider">
+        <div class="color-card neutral" data-name="Soft Beige" data-code="CV-301" data-color="#d8c6b3">
+          <div class="color-block" style="background:#d8c6b3;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-301</span>
+            <h3>Soft Beige</h3>
+          </div>
+        </div>
+
+        <div class="color-card neutral" data-name="Stone Grey" data-code="CV-302" data-color="#a8b1b9">
+          <div class="color-block" style="background:#a8b1b9;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-302</span>
+            <h3>Stone Grey</h3>
+          </div>
+        </div>
+
+        <div class="color-card neutral" data-name="Ivory Cream" data-code="CV-303" data-color="#efe3c8">
+          <div class="color-block" style="background:#efe3c8;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-303</span>
+            <h3>Ivory Cream</h3>
+          </div>
+        </div>
+
+        <div class="color-card neutral" data-name="Classic Taupe" data-code="CV-304" data-color="#b29a87">
+          <div class="color-block" style="background:#b29a87;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-304</span>
+            <h3>Classic Taupe</h3>
+          </div>
+        </div>
+
+        <div class="color-card neutral" data-name="Pearl White" data-code="CV-305" data-color="#f5f3ed">
+          <div class="color-block" style="background:#f5f3ed;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-305</span>
+            <h3>Pearl White</h3>
+          </div>
+        </div>
+
+        <div class="color-card neutral" data-name="Ash Sand" data-code="CV-306" data-color="#c8beb2">
+          <div class="color-block" style="background:#c8beb2;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-306</span>
+            <h3>Ash Sand</h3>
+          </div>
+        </div>
+      </div>
+
+      <button class="collection-arrow next-arrow" aria-label="Next neutral shades">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- Premium Collection -->
+  <section class="shade-section" data-group="premium">
+    <div class="shade-header">
+      <span class="mini-title">Premium Collection</span>
+      <h2>Signature Luxury Shades</h2>
+      <p>Distinctive tones for feature walls and premium spaces.</p>
+    </div>
+
+    <div class="collection-slider-wrapper">
+      <button class="collection-arrow prev-arrow" aria-label="Previous premium shades">&#10094;</button>
+
+      <div class="color-slider">
+        <div class="color-card premium" data-name="Royal Plum" data-code="CV-401" data-color="#5e3a6d">
+          <div class="color-block" style="background:#5e3a6d;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-401</span>
+            <h3>Royal Plum</h3>
+          </div>
+        </div>
+
+        <div class="color-card premium" data-name="Emerald Depth" data-code="CV-402" data-color="#2f6b5f">
+          <div class="color-block" style="background:#2f6b5f;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-402</span>
+            <h3>Emerald Depth</h3>
+          </div>
+        </div>
+
+        <div class="color-card premium" data-name="Midnight Blue" data-code="CV-403" data-color="#283b63">
+          <div class="color-block" style="background:#283b63;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-403</span>
+            <h3>Midnight Blue</h3>
+          </div>
+        </div>
+
+        <div class="color-card premium" data-name="Mocha Luxe" data-code="CV-404" data-color="#7a5b49">
+          <div class="color-block" style="background:#7a5b49;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-404</span>
+            <h3>Mocha Luxe</h3>
+          </div>
+        </div>
+
+        <div class="color-card premium" data-name="Olive Stone" data-code="CV-405" data-color="#7b7d5d">
+          <div class="color-block" style="background:#7b7d5d;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-405</span>
+            <h3>Olive Stone</h3>
+          </div>
+        </div>
+
+        <div class="color-card premium" data-name="Burgundy Silk" data-code="CV-406" data-color="#7c3048">
+          <div class="color-block" style="background:#7c3048;"></div>
+          <div class="color-info">
+            <span class="shade-code">CV-406</span>
+            <h3>Burgundy Silk</h3>
+          </div>
+        </div>
+      </div>
+
+      <button class="collection-arrow next-arrow" aria-label="Next premium shades">&#10095;</button>
+    </div>
+  </section>
+
+  <p id="noResultsMessage" class="no-results">No shades found.</p>
+
+  <!-- Shade Popup -->
+  <div class="shade-popup-overlay" id="shadePopupOverlay">
+    <div class="shade-popup-card" id="shadePopupCard">
+      <button class="close-popup" id="closePopup">&times;</button>
+
+      <h3 class="popup-brand">PAINTVERSE AI</h3>
+
+      <div class="popup-color-preview" id="popupColorPreview">
+        <div class="popup-circle"></div>
+      </div>
+
+      <div class="popup-details">
+        <h4 id="popupShadeName">Shade Name</h4>
+        <p id="popupShadeCode">Shade Code</p>
+      </div>
+
+      <div class="popup-actions">
+        <button class="popup-cart-btn" id="popupCartBtn" title="Add to Cart">🛒</button>
+        <button class="popup-like-btn" id="popupLikeBtn" title="Like">♡</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-column brand-column">
+        <h3>Paint<span>Verse AI</span></h3>
+        <p>
+          Premium paints and textures that bring life,
+          warmth, and beauty to every home.
+        </p>
+
+        <div class="follow-us">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#"><img src="icons/Insta.png" alt="Instagram"></a>
+            <a href="#"><img src="icons/Facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="icons/YouTube.png" alt="YouTube"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="colors.html">Colors</a>
+        <a href="visualizer.html">Visualizer</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Contact</h3>
+        <p><img src="icons/email.png" alt="Email"> support@PaintVerse AI.com</p>
+        <p><img src="icons/phone.png" alt="Phone"> +91 9999999999</p>
+        <p><img src="icons/location.png" alt="Location"> Pune, India</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 PaintVerse AI. All rights reserved.
+    </div>
+  </footer>
+
+  <script src="colors.js"></script>
+</body>
+</html>

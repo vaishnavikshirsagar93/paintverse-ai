@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title>Add User</title>
+<link rel="stylesheet" href="users.css">
+</head>
+
+<body>
+
+<link rel="stylesheet" href="add_user.css">
+
+
+<div class="container">
+
+<h2>Add New User</h2>
+
+<form id="addUserForm">
+
+<input type="text" id="username" placeholder="Username" required>
+<br><br>
+
+<input type="email" id="email" placeholder="Email" required>
+<br><br>
+
+<input type="password" id="password" placeholder="Password" required>
+<br><br>
+
+<select id="role">
+<option value="admin">admin</option>
+<option value="customer">customer</option>
+</select>
+
+<br><br>
+
+<button type="submit">Save User</button>
+<button type="button" onclick="goBack()">Cancel</button>
+
+</form>
+
+</div>
+
+<script src="add_user.js"></script>
+
+</body>
+</html>

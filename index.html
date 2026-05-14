@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PaintVerse AI | Online Paint Website</title>
+    <link rel="stylesheet" href="Style.css">
+</head>
+<body>
+
+<!--============ HEADER / NAVBAR ============-->
+<header>
+    <div class="logo-container">
+        <img src="images/logo.png" alt="PaintVerse AI" class="logo-img">
+        <h2 class="logo-text">Paint<span>Verse AI</span></h2>
+    </div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="products.html">Products</a>
+        <a href="colors.html">Colors</a>
+        <a href="visualizer.html">Visualizer</a>
+         <a href="contact.html">Contact</a>
+        <a href="liked-colors.html">❤️</a>
+        <a href="cart.html">🛒</a>
+
+        <a href="admin-login.html"><img src="icons\admin_icon.png" alt="Admin-Login"></a>
+    </nav>
+</header>
+
+<hr>
+
+<!--============ HERO SECTION ============-->
+<section class="hero-video">
+
+    <!-- Background Video -->
+    <video autoplay muted loop playsinline class="hero-bg-video">
+        <source src="videos/paint-hero2.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Dark Overlay -->
+    <div class="hero-overlay"></div>
+
+    <!-- Content -->
+    <div class="hero-content">
+        <h1 class="hero-title">
+            Color Your World with PaintVerseAI
+            </h1>
+
+        <p class="hero-subtitle">
+               Experience real paint shades before you paint your walls
+               </p>
+    </div>
+
+</section>
+
+<hr>
+
+<!--============ PAINT CATEGORIES ============-->
+<section class="categories" id="categories">
+    <h2 class="section-title">Our Paint Categories</h2>
+
+    <div class="category-grid">
+
+        <div class="category-card">
+            <img src="images/interior.png" alt="Interior Paint">
+            <h3>Interior Paints</h3>
+            <p>Beautiful, smooth colors for living rooms and bedrooms.</p>
+            <a href="products.html?category=interior#product-range" class="explore-btn">Explore</a>
+        </div>
+
+        <div class="category-card">
+            <img src="images/exterior.jpeg" alt="Exterior Paint">
+            <h3>Exterior Paints</h3>
+            <p>Weather-resistant paints for long-lasting protection.</p>
+            <a href="products.html?category=exterior#product-range" class="explore-btn">Explore</a>
+        </div>
+
+        <div class="category-card">
+            <img src="images/texture.jpeg" alt="Texture Paint">
+            <h3>Texture Paints</h3>
+            <p>Modern textures for premium wall finishes.</p>
+            <a href="products.html?category=texture#product-range" class="explore-btn">Explore</a>
+        </div>
+
+        <div class="category-card">
+            <img src="images/wallpaper.png" alt="Wallpaper">
+            <h3>Wallpapers</h3>
+            <p>Stylish designs to transform your interiors.</p>
+            <a href="products.html?category=decor#product-range" class="explore-btn">Explore</a>
+        </div>
+
+    </div>
+</section>
+
+<hr>
+
+<!-- ================= VISUALIZER PRO ================= -->
+<section class="visualizer-preview">
+    <div class="visualizer-overlay"></div>
+
+    <div class="visualizer-content">
+        <h2>See Real Paint Shades on Your Walls</h2>
+        <p>Experience how colors transform your space before you paint.</p>
+        <button class="visualizer-btn"><a href="visualizer.html">Try Color Visualizer</a></button>
+    </div>
+</section>
+
+<hr>
+
+<!-- ================= CUSTOMER SIGNUP ================= -->
+<section class="signup-section">
+    <div class="signup-overlay"></div>
+
+    <div class="signup-box">
+        <h2>Create Your Account</h2>
+        <p>Join PaintVerse AI and explore amazing paint solutions</p>
+
+        <form id="signupForm">
+
+    <!-- Full Name + Username -->
+    <div class="form-row">
+
+    <!-- Full Name -->
+    <div class="form-group">
+        <label>Full Name</label>
+
+        <input type="text"
+               id="fullname"
+               placeholder="Enter full name"
+               pattern="[A-Za-z\s]{3,50}"
+               required>
+
+        <small class="hint-text">
+            Only alphabets allowed
+        </small>
+    </div>
+
+    <!-- Username -->
+    <div class="form-group">
+        <label>Username</label>
+
+        <input type="text"
+               id="username"
+               placeholder="Enter username"
+               pattern="[A-Za-z0-9_]{4,15}"
+               required>
+
+        <small class="hint-text">
+            4-15 characters allowed
+        </small>
+    </div>
+
+</div>
+
+<!-- Email + Phone -->
+<div class="form-row">
+
+    <!-- Email -->
+    <div class="form-group">
+
+        <label>Email Address</label>
+
+        <input type="email"
+               id="email"
+               placeholder="Enter your email"
+               required>
+
+        <small class="hint-text">
+            Example: abc@gmail.com
+        </small>
+
+    </div>
+
+    <!-- Phone -->
+    <div class="form-group">
+
+        <label>Phone Number</label>
+
+        <input type="tel"
+               id="phone"
+               placeholder="Enter phone number"
+               pattern="[0-9]{10}"
+               required>
+
+        <small class="hint-text">
+            Enter 10 digit mobile number
+        </small>
+
+    </div>
+
+</div>
+
+<!-- Gender + Role -->
+<div class="form-row">
+
+    <!-- Gender -->
+    <div class="form-group">
+
+        <label>Gender</label>
+
+        <select id="gender" required>
+
+            <option value="">Select Gender</option>
+
+            <option value="Male">Male</option>
+
+            <option value="Female">Female</option>
+
+            <option value="Other">Other</option>
+
+        </select>
+
+    </div>
+
+    <!-- Role -->
+    <div class="form-group">
+
+        <label>Role</label>
+
+        <select id="role" required>
+
+            <option value="">Select Role</option>
+
+            <option value="Customer">Customer</option>
+
+            <option value="Admin">Admin</option>
+
+        </select>
+
+    </div>
+
+</div>
+
+    <!-- Address -->
+    <div class="form-group full-width">
+            <label>Address</label>
+            <textarea id="address"
+                    placeholder="Enter your address"
+                    minlength="10"
+                    maxlength="200"
+                    required></textarea>
+            </div>
+
+ <!-- Password -->
+ <div class="form-row">
+
+    <!-- Password -->
+    <div class="form-group">
+        <label>Password</label>
+        <input type="password"
+               id="password"
+               placeholder="Create password"
+               pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z]).{8,}"
+               title="Password must contain at least 8 characters, one uppercase letter, one lowercase letter, and one number"
+               required>
+        <small class="hint-text">
+        Minimum 8 characters, one uppercase & one number
+    </small> 
+
+    </div>
+
+    <!-- Confirm Password -->
+    <div class="form-group">
+        <label>Confirm Password</label>
+        <input type="password"
+               id="confirmPassword"
+               placeholder="Confirm password"
+               required>
+        <small class="hint-text">
+        Must match your password
+    </small>
+
+    </div>
+
+</div>
+
+            <!-- Signup Button -->
+            <button type="submit">Sign Up</button>
+
+            <!-- Login Link -->
+            <p class="login-link">
+                Already have an account? <a href="login.html">Login</a>
+            </p>
+
+            <!-- Result -->
+            <div class="result" id="signupResult"></div>
+
+        </form>
+    </div>
+</section>
+
+<!-- ================= VALIDATION SCRIPT ================= -->
+<script>
+
+document.getElementById("signupForm").addEventListener("submit", function(event){
+
+    let password = document.getElementById("password").value;
+    let confirmPassword = document.getElementById("confirmPassword").value;
+
+    // Password Match Validation
+    if(password !== confirmPassword){
+        event.preventDefault();
+
+        document.getElementById("signupResult").innerHTML =
+            "❌ Password and Confirm Password do not match";
+
+        document.getElementById("signupResult").style.color = "red";
+    }
+    else{
+        document.getElementById("signupResult").innerHTML =
+            "✅ Registration Successful";
+
+        document.getElementById("signupResult").style.color = "lime";
+    }
+
+});
+
+</script>
+
+<hr>
+
+
+<!-- Chatbot -->
+<div class="chatbot-container">
+  <button class="chatbot-toggle" onclick="toggleChatbot()">💬</button>
+
+  <div class="chatbot-box" id="chatbotBox">
+    <div class="chatbot-header">
+      <div>
+        <h3>PaintVerse AI Assistant</h3>
+        <p>Online paint guide</p>
+      </div>
+      <button onclick="toggleChatbot()">×</button>
+    </div>
+
+    <div class="chatbot-messages" id="chatMessages">
+      <div class="bot-message">
+        👋 Hi! I can help you with paints, colors, visualizer, cart and payments.
+      </div>
+
+      <div class="quick-questions">
+        <button onclick="quickQuestion('Show me paint products')">Products</button>
+        <button onclick="quickQuestion('How to use visualizer?')">Visualizer</button>
+      </div>
+    </div>
+
+    <div class="chatbot-input">
+      <input type="text" id="userInput" placeholder="Ask about PaintVerse AI..." />
+      <button onclick="sendMessage()">➤</button>
+    </div>
+  </div>
+</div>
+
+<link rel="stylesheet" href="chatbot.css">
+<script src="chatbot.js"></script>
+
+
+<!-- ================= Footer ================= -->
+<footer class="site-footer">
+    <div class="footer-container">
+
+        <!-- Brand + Follow Us -->
+        <div class="footer-column brand-column">
+            <h3>PaintVerse AI</h3>
+            <p>
+                Premium paints and textures that bring life,
+                warmth, and beauty to every home.
+            </p>
+
+            <div class="follow-us">
+                <h4>Follow Us</h4>
+                <div class="social-icons">
+                    <a href="#">
+                        <img src="icons/Insta.png" alt="Instagram" width="30">
+                        <img src="icons/Facebook.png" alt="Facebook" width="30">
+                        <img src="icons/YouTube.png" alt="YouTube" width="30">
+                    </a>
+
+                </div>
+            </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-column">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="colors.html">Colors</a>
+            <a href="visualizer.html">Visualizer</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-column">
+            <h3>Contact</h3>
+            <p><img src="icons/email.png" alt="Email:" width="20"> support@PaintVerse AI.com</p>
+            <p><img src="icons/phone.png" alt="Phone:" width="20"> +91 9999999999</p>
+            <p><img src="icons/location.png" alt="Location:" width="20">Pune,India</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        © 2026 PaintVerse AI. All rights reserved.
+    </div>
+</footer>
+
+<script src="Script.js"></script>
+</body>
+</html>

@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PaintVerse AI | Products</title>
+  <link rel="stylesheet" href="products.css" />
+</head>
+<body>
+
+  <!--============ HEADER / NAVBAR ============-->
+<header>
+    <div class="logo-container">
+        <img src="images/logo.png" alt="PaintVerse AI" class="logo-img">
+        <h2 class="logo-text">Paint<span>Verse AI</span></h2>
+    </div>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="colors.html">Colors</a>
+        <a href="visualizer.html">Visualizer</a>
+         <a href="contact.html">Contact</a>
+        <a href="liked-colors.html">❤️</a>
+        <a href="cart.html">🛒</a>
+
+    </nav>
+</header>
+
+<hr>
+
+  <section class="products-hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <span class="hero-tag">PREMIUM PRODUCT RANGE</span>
+      <h1>Paints Crafted for Beautiful, Modern Living</h1>
+      <p>
+        Explore elegant interior emulsions, durable exterior coatings, luxury texture finishes,
+        and decorative wall solutions designed to transform every corner of your home.
+      </p>
+
+      <div class="hero-buttons">
+        <a href="#product-range" class="btn btn-primary">Discover Range</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="trust-strip">
+    <div class="trust-item">
+      <h3>Premium Finish</h3>
+      <p>Rich and elegant paint quality for modern homes.</p>
+    </div>
+    <div class="trust-item">
+      <h3>Long Lasting</h3>
+      <p>Durable solutions built for everyday beauty.</p>
+    </div>
+    <div class="trust-item">
+      <h3>Stylish Shades</h3>
+      <p>Curated colors and textures for every design style.</p>
+    </div>
+    <div class="trust-item">
+      <h3>Smart Selection</h3>
+      <p>Choose paint by category, finish, and room type.</p>
+    </div>
+  </section>
+
+  <section class="section intro-section">
+    <div class="intro-premium-box">
+      <span class="intro-badge">Smart Paint Selection</span>
+      <h3>Discover Paints That Balance Style, Quality, and Performance</h3>
+      <p>
+        ColorVista offers a refined and user-friendly way to explore premium paints,
+        compare finishes, and choose the right product for interiors, exteriors,
+        textures, and decorative walls.
+      </p>
+
+      <div class="intro-mini-points">
+        <span>Premium Finishes</span>
+        <span>Modern Shades</span>
+        <span>Easy Product Discovery</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section categories-section">
+    <div class="section-header">
+      <span class="mini-title">SHOP BY CATEGORY</span>
+      <h2>Explore Our Core Paint Categories</h2>
+    </div>
+
+    <div class="category-grid">
+      <div class="category-card">
+        <div class="category-image-wrap">
+          <img src="images/interior.png" alt="Interior Paints">
+        </div>
+        <div class="category-content">
+          <span class="category-label">Elegant Interiors</span>
+          <h3>Interior Paints</h3>
+          <p>
+            Smooth and refined wall finishes for bedrooms, living rooms, dining spaces,
+            and stylish home interiors.
+          </p>
+          <a href="#product-range" onclick="filterCategory('interior')">View Collection</a>
+        </div>
+      </div>
+
+      <div class="category-card">
+        <div class="category-image-wrap">
+          <img src="images/exterior.jpeg" alt="Exterior Paints">
+        </div>
+        <div class="category-content">
+          <span class="category-label">Weather Protection</span>
+          <h3>Exterior Paints</h3>
+          <p>
+            High-performance exterior coatings designed to resist heat, rain, fading,
+            and harsh outdoor conditions.
+          </p>
+          <a href="#product-range" onclick="filterCategory('exterior')">View Collection</a>
+        </div>
+      </div>
+
+      <div class="category-card">
+        <div class="category-image-wrap">
+          <img src="images/texture.jpeg" alt="Texture Finishes">
+        </div>
+        <div class="category-content">
+          <span class="category-label">Designer Walls</span>
+          <h3>Texture Finishes</h3>
+          <p>
+            Create luxury statement walls with modern textures, artistic finishes,
+            and premium decorative depth.
+          </p>
+          <a href="#product-range" onclick="filterCategory('texture')">View Collection</a>
+        </div>
+      </div>
+
+      <div class="category-card">
+        <div class="category-image-wrap">
+          <img src="images/wallpaper.png" alt="Decor Finishes">
+        </div>
+        <div class="category-content">
+          <span class="category-label">Creative Décor</span>
+          <h3>Decor Finishes</h3>
+          <p>
+            Decorative wall solutions inspired by premium wall styling,
+            patterns, and elegant modern homes.
+          </p>
+          <a href="#product-range" onclick="filterCategory('decor')">View Collection</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section feature-banner">
+    <div class="feature-text">
+      <span class="mini-title">FEATURED COLLECTION</span>
+      <h2>Luxury Finishes for Contemporary Indian Homes</h2>
+      <p>
+        From calm minimalist walls to bold designer surfaces, our curated paint range brings
+        together aesthetics, finish quality, and long-lasting protection for modern living spaces.
+      </p>
+      <ul class="feature-points">
+        <li>Rich matte, silk, gloss, and texture options</li>
+        <li>Designer-ready premium wall solutions</li>
+        <li>Beautiful product presentation for easy selection</li>
+      </ul>
+    </div>
+
+    <div class="feature-image">
+      <img src="images/product1.jpeg" alt="Modern room design">
+    </div>
+  </section>
+
+  <section class="section product-range-section" id="product-range">
+    <div class="section-header">
+      <span class="mini-title">OUR COLLECTION</span>
+      <h2>Featured Products</h2>
+      <p>
+        Browse premium paints by category. Use the filter buttons to quickly explore the range.
+      </p>
+    </div>
+
+    <div class="filter-buttons">
+      <button class="filter-btn active" data-filter="all">All Products</button>
+      <button class="filter-btn" data-filter="interior">Interior</button>
+      <button class="filter-btn" data-filter="exterior">Exterior</button>
+      <button class="filter-btn" data-filter="texture">Texture</button>
+      <button class="filter-btn" data-filter="decor">Decor</button>
+    </div>
+
+    <div id="adminAddProductBtnBox" style="margin-bottom: 30px; display: none;">
+      <a href="add-product.html" class="btn btn-primary">Add Product</a>
+    </div>
+
+    <div class="product-grid" id="productGrid">
+
+
+      </div>
+
+  </section>
+
+  <section class="section why-choose-section">
+    <div class="section-header">
+      <span class="mini-title">WHY PaintVerse AI</span>
+      <h2>More Than Paint, A Better Product Experience</h2>
+    </div>
+
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">01</div>
+        <h3>Premium Presentation</h3>
+        <p>A modern and visually attractive product layout that feels like a real brand website.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">02</div>
+        <h3>Easy Product Discovery</h3>
+        <p>Users can quickly browse products by category and explore finishes more easily.</p>
+      </div>
+
+      <div class="why-card">
+        <div class="why-icon">03</div>
+        <h3>Better Decision Making</h3>
+        <p>Product cards, category sections, and organized details help users compare options.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section smart-choice">
+    <div class="smart-choice-box">
+      <div class="smart-choice-text">
+        <span class="mini-title">SMART PAINT SELECTION</span>
+        <h2>Choose Paints With More Confidence</h2>
+        <p>
+          PaintVerse AI helps users discover paint solutions for interiors, exteriors, decorative walls,
+          and feature surfaces in a stylish and organized way.
+        </p>
+        <p>
+          Whether the goal is elegance, durability, or a designer look, this product experience
+          makes paint selection simple and attractive.
+        </p>
+        <a href="expert.html" class="btn btn-primary">Get Expert Help</a>
+      </div>
+
+      <div class="smart-choice-image">
+        <img src="images/product2.webp" alt="Beautiful painted room">
+      </div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-column brand-column">
+        <h3>Paint<span>Verse AI</span></h3>
+        <p>
+          Premium paints and textures that bring life,
+          warmth, and beauty to every home.
+        </p>
+
+        <div class="follow-us">
+          <h4>Follow Us</h4>
+          <div class="social-icons">
+            <a href="#"><img src="icons/Insta.png" alt="Instagram"></a>
+            <a href="#"><img src="icons/Facebook.png" alt="Facebook"></a>
+            <a href="#"><img src="icons/YouTube.png" alt="YouTube"></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-column">
+        <h3>Quick Links</h3>
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="colors.html">Colors</a>
+        <a href="visualizer.html">Visualizer</a>
+        <a href="cart.html">Cart</a>
+      </div>
+
+      <div class="footer-column">
+        <h3>Contact</h3>
+        <p><img src="icons/email.png" alt="Email"> support@PaintVerse AI.com</p>
+        <p><img src="icons/phone.png" alt="Phone"> +91 9999999999</p>
+        <p><img src="icons/location.png" alt="Location"> Pune, India</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      © 2026 PaintVerse AI. All rights reserved.
+    </div>
+  </footer>
+
+  <div id="productModal" class="product-modal">
+    <div class="product-modal-content">
+      <span class="close-btn" onclick="closeProductModal()">&times;</span>
+
+      <div class="modal-left">
+        <img id="modalImage" src="" alt="Product Image">
+      </div>
+
+      <div class="modal-right">
+        <h2 id="modalName"></h2>
+        <p id="modalCategory" class="modal-category"></p>
+        <p id="modalDescription"></p>
+
+        <div class="price-box">
+          <span id="modalOriginalPrice" class="old-price"></span>
+          <span id="modalDiscount" class="discount-badge"></span>
+        </div>
+
+        <h3 id="modalPrice" class="final-price"></h3>
+
+        <p><strong>Finish:</strong> <span id="modalFinish"></span></p>
+        <p><strong>Coverage:</strong> <span id="modalCoverage"></span></p>
+        <p><strong>Available Sizes:</strong> <span id="modalSize"></span></p>
+        <p><strong>Drying Time:</strong> <span id="modalDrying"></span></p>
+        <p><strong>Rating:</strong> ⭐ <span id="modalRating"></span></p>
+
+        <div class="feature-list-box">
+          <strong>Features:</strong>
+          <ul id="modalFeatures"></ul>
+        </div>
+
+        <button id="modalAddToCart" class="btn btn-primary">Add to Cart</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="products.js"></script>
+</body>
+</html>

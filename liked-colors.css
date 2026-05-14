@@ -1,0 +1,204 @@
+/* ================= HEADER ================= */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #243b55;
+    padding: 15px 40px;
+    color: white;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;  
+}
+
+.logo-img {
+    height: 35px;
+    width: auto;
+}
+
+.logo-text {
+    font-size: 24px;
+    font-weight: 600;
+    color: white;   
+    margin: 0;
+}
+
+/* Gradient effect */
+.logo-text span {
+    background: linear-gradient(90deg, #ff7b54, #667eea, #00c9a7);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 15px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/*IMAGE FIX */
+header img {
+    width: 35px;
+    height: 35px;
+    position: relative;
+    top: 5px;   
+}
+
+.liked-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 40px;
+    justify-content: flex-start;
+}
+
+.liked-card {
+    width: 220px;   
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: 0.3s ease;
+}
+
+.color-block {
+    width: 100%;
+    height: 140px;
+    border-radius: 10px 10px 0 0;
+}
+
+.liked-card:hover {
+    transform: translateY(-5px);
+}
+
+.liked-shade {
+    width: 100%;
+    min-height: 180px;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+.liked-info {
+    padding: 16px;
+    text-align: center;
+}
+
+.liked-info h3 {
+    margin: 0 0 8px;
+    font-size: 18px;
+    color: #222;
+}
+
+.liked-info p {
+    margin: 0;
+    font-size: 14px;
+    color: #666;
+}
+
+/* ================= FOOTER ================= */
+.site-footer {
+    background: #0f172a;
+    color: #e5e7eb;
+    padding: 60px 50px 20px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 40px;
+}
+
+.footer-column h3 {
+    font-size: 18px;
+    margin-bottom: 14px;
+    color: #ffffff;
+}
+
+.footer-column h4 {
+    font-size: 15px;
+    margin-bottom: 15px;
+    color: #fbbf24;
+}
+
+.footer-column p {
+    margin-bottom: 10px;
+    font-size: 14px;
+    line-height: 1.6;
+    color: #cbd5e1;
+}
+
+.footer-column a {
+    display: block;
+    font-size: 14px;
+    color: #cbd5e1;
+    margin-bottom: 8px;
+    text-decoration: none;
+}
+
+.footer-column a:hover {
+    color: #fbbf24;
+}
+
+/* Follow Us under brand */
+.follow-us {
+    margin-top: 50px;
+    margin-left: 10px;
+}
+
+.social-icons a {
+    font-size: 18px;
+    margin-right: 50px;
+    display: flex;
+    gap: 16px;
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: #fbbf24;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    padding-top: 15px;
+    text-align: center;
+    border-top: 3px solid rgba(255,255,255,0.1);
+    font-size: 13px;
+    color: #94a3b8;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero {
+        height: 70vh;
+    }
+
+    .hero-content h1 {
+        font-size: 28px;
+    }
+}

@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* FULL BACKGROUND IMAGE */
+body {
+    height: 100vh;
+    background: url("images/login-bg.png") no-repeat center center;
+    background-size: cover;
+    position: relative;
+}
+
+/* DARK PREMIUM OVERLAY */
+.overlay {
+    height: 100vh;
+    width: 100%;
+    background: linear-gradient(
+        rgba(0,0,0,0.65),
+        rgba(0,0,0,0.65)
+    );
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 120px;
+}
+
+/* LEFT SIDE TEXT */
+.left-content {
+    color: white;
+    max-width: 450px;
+    align-self: flex-start;
+    margin-top: 140px;
+}
+
+.left-content h1 {
+    font-size: 60px;
+    letter-spacing: 4px;
+    font-weight: 600;
+}
+
+/* IMPRESSIVE GRADIENT LINE */
+.line {
+    width: 120px;
+    height: 3px;
+    margin: 25px 0;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #f60395, #dc831d, #219ebc, #9a2b5b);
+    background-size: 300% 300%;
+    animation: gradientMove 4s infinite linear;
+}
+
+/* Line Animation */
+@keyframes gradientMove {
+    0% { background-position: 0% }
+    100% { background-position: 300% }
+}
+
+.left-content p {
+    font-size: 20px;
+    line-height: 1.6;
+    color: rgba(255,255,255,0.85);
+}
+
+/* RIGHT SIDE LOGIN BOX */
+.login-box {
+    width: 420px;
+    background: rgba(94, 32, 78, 0.95);
+    padding: 70px 45px;
+    
+    /*  CURVE SHAPE LIKE PREVIOUS */
+    border-top-left-radius: 180px;
+    border-top-right-radius: 25px;
+    border-bottom-right-radius: 25px;
+    border-bottom-left-radius: 25px;
+
+    box-shadow: 0 30px 60px rgba(0,0,0,0.6);
+    color: white;
+    backdrop-filter: blur(6px);
+}
+
+/* PROFILE ICON */
+.profile-icon {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.profile-icon img {
+    width: 100px;
+    opacity: 0.85;
+}
+
+/* INPUT FIELDS */
+.input-box {
+    position: relative;
+    margin-bottom: 35px;
+}
+
+.input-box .icon {
+    position: absolute;
+    left: 0;
+    top: 8px;
+    font-size: 16px;
+}
+
+.input-box input {
+    width: 100%;
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid rgba(255,255,255,0.7);
+    padding: 10px 0 10px 25px;
+    color: white;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-box input:focus {
+    border-bottom: 1px solid #ffb703;
+}
+
+.input-box input::placeholder {
+    color: rgba(255,255,255,0.8);
+}
+
+/* OPTIONS */
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 40px;
+}
+
+.options a {
+    color: #ffd166;
+    text-decoration: none;
+}
+
+.options a:hover {
+    text-decoration: underline;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    width: 100%;
+    padding: 18px;
+    border: none;
+    border-radius: 50px;
+    font-size: 16px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    color: white;
+    cursor: pointer;
+
+    /* Premium Gradient */
+    background: linear-gradient(90deg, #ff006e, #8338ec, #3a86ff);
+    background-size: 300% 300%;
+
+    transition: all 0.4s ease;
+}
+
+/* Gradient Animation */
+.login-btn:hover {
+    animation: gradientShift 3s infinite linear;
+    transform: translateY(-4px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+/* Click Effect */
+.login-btn:active {
+    transform: scale(0.96);
+}
